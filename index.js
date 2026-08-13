@@ -12,15 +12,20 @@ let grade;
 
 if (average >= 90) {
     grade = "A+";
-} else if (average >= 80) {
+}
+else if (average >=80 && average <= 89) {
     grade = "A";
-} else if (average >= 70) {
+}
+else if (average >= 70 && average <= 79) {
     grade = "B";
-} else if (average >= 60) {
+}
+else if (average >= 60 && average <= 69) {
     grade = "C";
-} else if (average >= 50) {
+}
+else if (average >= 50 && average <= 59) {
     grade = "D";
-} else {
+}
+else {
     grade = "F";
 }
 
